@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "pvr_apaches_martini_bar",
+    "name": "Apaches Martini Bar",
+    "latitude": 20.6010573,
+    "longitude": -105.2375952,
+    "status": "WORTH_ASKING",
+    "address": "Olas Altas 439, Zona Romántica, Puerto Vallarta, Jalisco",
+    "notes": "Described by Fodor's as Puerto Vallarta's original martini bar. No pickletini on any menu found.",
+    "sourceUrl": "https://fodors.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/things-to-do/nightlife/reviews/apaches-200272",
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "pvr_chictini",
+    "name": "Chictini",
+    "latitude": 20.5998772,
+    "longitude": -105.2369754,
+    "status": "WORTH_ASKING",
+    "address": "Púlpito 179, Zona Romántica, Puerto Vallarta, Jalisco",
+    "notes": "Sky bar in the Pinnacle tower with a cocktail and martini menu. No pickletini on any menu found.",
+    "sourceUrl": "https://gaypv.com/places/chictini-puerto-vallarta/",
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "pvr_garbo_piano_bar",
+    "name": "Garbo Piano Bar",
+    "latitude": 20.5995653,
+    "longitude": -105.2376712,
+    "status": "WORTH_ASKING",
+    "address": "Púlpito, Zona Romántica, Puerto Vallarta, Jalisco",
+    "notes": "Described as a martini bar with live music. No pickletini on any menu found.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garbo_(Puerto_Vallarta)",
+    "lastVerified": "2026-12-18"
+  }
+]
