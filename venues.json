@@ -31,5 +31,31 @@
     "notes": "Described as a martini bar with live music. No pickletini on any menu found.",
     "sourceUrl": "https://en.wikipedia.org/wiki/Garbo_(Puerto_Vallarta)",
     "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "syd_bar_herbs",
+    "name": "Bar Herbs",
+    "latitude": -33.8700603,
+    "longitude": 151.2052162,
+    "status": "CONFIRMED",
+    "address": "Downstairs, 213 Clarence St, Sydney NSW 2000",
+    "openingHours": "Tue-Wed 16:00-00:00, Thu-Sat 16:00-02:00, Sun 16:00-00:00, Mon closed",
+    "website": "https://www.muchogroup.com.au/herbs",
+    "notes": "Basement martini bar. Ask for the New York Martini, described as taking its flavour from dill aquavit and pickle brine. Listed from published menu coverage, not a visit.",
+    "sourceUrl": "https://www.sydneytravelguide.com.au/news/bar-herbs-review/",
+    "lastVerified": "2026-12-25"
+  },
+  {
+    "id": "syd_bar_planet",
+    "name": "Bar Planet",
+    "latitude": -33.8982091,
+    "longitude": 151.1776364,
+    "status": "WORTH_ASKING",
+    "address": "16 Enmore Rd, Newtown NSW 2042",
+    "openingHours": "Mon-Thu 16:00-00:00, Fri 16:00-02:00, Sat 15:00-02:00, Sun 15:00-00:00",
+    "website": "https://www.muchogroup.com.au/barplanet",
+    "notes": "Martini bar, sister venue to Bar Herbs. Ran a one-off dirty martini event in August 2025 with pickle garnishes. No pickletini on any menu found.",
+    "sourceUrl": "https://www.broadsheet.com.au/sydney/event/worlds-dirtiest-martini-bar",
+    "lastVerified": "2026-12-25"
   }
 ]
